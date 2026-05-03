@@ -1,0 +1,49 @@
+# Build outputs
+target/
+build/
+out/
+.gradle/
+.m2/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+.tmp/
+tmp/
+
+# Secrets (never commit)
+*.pem
+*.key
+*.crt
+.env
+.env.*
+secrets/
+!docs/runbooks/secrets-handling.md
+
+# Kubernetes / Helm
+charts/*.tgz
+infra/**/.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Test artifacts
+coverage/
+*.lcov
+jacoco-report/
+zap-report/
+
+# Node (Newman/Postman tooling)
+node_modules/
+
+# Python (any helper scripts)
+__pycache__/
+*.pyc
+.venv/
