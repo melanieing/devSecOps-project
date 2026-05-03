@@ -80,7 +80,7 @@
 - [ ] 명령어가 Ubuntu 24.04에서 그대로 동작하는 형태인가?
 - [ ] 16GB RAM 환경에서 실행 가능한 리소스 수준인가?
 - [ ] 추천 도구가 **0원(무료)** 으로 사용 가능한가? 유료 의존이 숨어있지 않은가?
-- [ ] `docs/requirements.md` 의 모든 항목(B/A 시리즈 33개, 본 프로젝트는 [선] 포함 전부 필수)이 현재 작업/계획에 매핑되어 있는가? `docs/BACKLOG.md` 와 `docs/traceability-matrix.md` 에서 R-ID 역참조를 점검했는가?
+- [ ] `docs/requirements.md` 의 모든 항목(B/A 시리즈 **31개** = B 16 + A 15, 본 프로젝트는 [선] 포함 전부 필수)이 현재 작업/계획에 매핑되어 있는가? `docs/BACKLOG.md` 와 `docs/traceability-matrix.md` 에서 R-ID 역참조를 점검했는가?
 
 ---
 

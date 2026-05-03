@@ -75,7 +75,7 @@
 | A1.2.2 | 필수 | **Trivy** Kubernetes manifest 스캔 (`trivy config`) 으로 privileged·root 실행 사전 차단 | `.github/workflows/trivy.yaml`, HIGH 이상 1건이라도 발견 시 fail |
 | A1.2.3 | 필수 | 보안 스캔 결과를 **Slack `#security-report`** 채널 연동 | Incoming Webhook URL을 GitHub Secrets로 관리, 실패 시 Slack 메시지 캡처 |
 | A1.2.4 | [선] | **OWASP ZAP** staging 배포 후 DAST 수행 + GitHub Security 탭에 SARIF 업로드 | ZAP Full Scan Action + `github/codeql-action/upload-sarif`, Security 탭 캡처 |
-| A1.2.5 | [선] | **OPA Gatekeeper** ConstraintTemplate 으로 `runAsNonRoot:true`·`readOnlyRootFilesystem:true` 강제, 위반 배포 거부 검증 | ConstraintTemplate + Constraint, 위반 Deployment apply 시 admission denied 로그 |
+| A1.2.5 | [선] | **OPA Gatekeeper** ConstraintTemplate 으로 `runAsNonRoot:true`·`readOnlyRootFilesystem:true` 를 **`bookflow` Namespace 전체에 강제**, 위반 배포 거부 검증 | ConstraintTemplate + Constraint(`match.namespaces=[bookflow]`), 위반 Deployment apply 시 admission denied 로그 |
 
 ### A-3. 보안 아키텍처 재설계
 
@@ -96,7 +96,7 @@
 - **R-ID 총합**: **31개**
 - 본 프로젝트는 [선] 포함 **31개 전부**를 필수 구현 대상으로 추적한다.
 
-> CLAUDE.md 의 "33개" 표기는 사용자 원문 보존을 위해 그대로 유지하였으나, 실제 추적되는 R-ID는 31개임 (사용자 확인 필요 시 갱신).
+> 항목 수 31개는 사용자 확인 완료 (2026-05-03). 본 매트릭스가 단일 진실의 원천(Single Source of Truth)이다.
 
 ---
 
